@@ -1,0 +1,59 @@
+{
+    "race_metadata": {
+        "name": "NODA Halloween Freaky 5k",
+        "date": "2026-10-24",
+        "distance_value": 5,
+        "distance_unit": "kilometers",
+        "type": "Road",
+        "surface": "Asphalt",
+        "course_style": "Loop",
+        "start_city": "Charlotte",
+        "start_state": "NC",
+        "end_state": "NC",
+        "personal_states_covered": [
+            "NC"
+        ],
+        "location_gps": [
+            35.2494,
+            -80.7963
+        ]
+    },
+    "results": {
+        "official_time": "00:23:20",
+        "elevation_gain": 183,
+        "elevation_loss": 185,
+        "elevation_unit": "feet",
+        "status": "Finished",
+        "is_official": true,
+        "is_sanctioned": true,
+        "team_name": "",
+        "personal_legs": [],
+        "notes": "Start/finish at Great Wagon Road Distillery, 610 Anderson St. Costume contest and post-race party. Benefits NoDa NBA."
+    },
+    "weather": {
+        "temp": 65,
+        "feels_like": 65,
+        "humidity": 45,
+        "wind_speed": 9,
+        "wind_direction": "NE",
+        "condition": "Mostly Clear"
+    },
+    "rankings": {
+        "overall_rank": 27,
+        "overall_total": 610,
+        "group_name": "M 40-44",
+        "group_rank": 3,
+        "group_total": 26
+    },
+    "sources": {
+        "original_url": "https://runsignup.com/Race/Results/Overview/114242",
+        "athlinks_url": "",
+        "strava_url": [
+            "https://www.strava.com/activities/20718052350"
+        ],
+        "local_files": [
+            "activity.gpx",
+            "results.pdf"
+        ]
+    }
+}
