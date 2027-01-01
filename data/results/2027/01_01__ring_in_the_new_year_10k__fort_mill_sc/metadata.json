@@ -24,11 +24,11 @@
         "elevation_loss": 456,
         "elevation_unit": "feet",
         "status": "Finished",
-        "is_official": false,
+        "is_official": true,
         "is_sanctioned": true,
         "team_name": "",
         "personal_legs": [],
-        "notes": "Anne Springs Close Greenway, Rush Pavilion start. Time is from GPS watch pending official results."
+        "notes": "Anne Springs Close Greenway, Rush Pavilion start."
     },
     "weather": {
         "temp": 39,
@@ -39,20 +39,21 @@
         "condition": "Fair"
     },
     "rankings": {
-        "overall_rank": null,
-        "overall_total": null,
-        "group_name": null,
-        "group_rank": null,
-        "group_total": null
+        "overall_rank": 28,
+        "overall_total": 43,
+        "group_name": "M 40-49",
+        "group_rank": 4,
+        "group_total": 4
     },
     "sources": {
-        "original_url": "https://raceroster.com/events/2027/124508/ring-in-the-new-year",
+        "original_url": "https://www.webscorer.com/racealldetails?raceid=458758",
         "athlinks_url": "",
         "strava_url": [
             "https://www.strava.com/activities/21546729717"
         ],
         "local_files": [
-            "activity.gpx"
+            "activity.gpx",
+            "results.xlsx"
         ]
     }
 }
